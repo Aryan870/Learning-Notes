@@ -506,7 +506,7 @@ docker ps          # works
 
 ---
 
-## 9. `sudo`: Controlled Privilege Escalation ⚡
+## 9. `sudo`: Controlled Privilege Escalation
 
 ### Core Concept
 

@@ -2,7 +2,7 @@
 
 > **`ip` · `ss` · `nmcli` · DNS · Firewall: the DevOps practical view.**
 >
-> Previous: [tar, Compression & Backups](05-tar-compression-backups.md)
+> Previous: [tar, Compression & Backups](05-tar-compression-backups.md) · Next: [Processes & Signals](07-processes-signals.md)
 
 > 🧠 **DevOps networking mindset:** as a DevOps engineer, networking means answering four questions:
 >
